@@ -44,5 +44,3 @@ app.*.map.json
 # local.properties (contains SDK path)
 **/android/local.properties
 
-# iOS
-ios/
